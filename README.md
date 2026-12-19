@@ -53,8 +53,7 @@ Because of the symmetry of the tee, when power enters the auxiliary arm and the 
 
 ## Observation
 
-<img width="1080" height="478" alt="image" src="https://github.com/user-attachments/assets/45156846-39f2-490c-90a2-0ee6f3367d08" />
-
+<img width="1280" height="882" alt="WhatsApp Image 2026-12-19 at 9 49 47 AM (10)" src="https://github.com/user-attachments/assets/ce73aa91-f4eb-4b3e-8784-2a380358ea20" />
 
 
 ---
@@ -69,4 +68,5 @@ Because of the symmetry of the tee, when power enters the auxiliary arm and the 
 
 ## Result
 
-The characteristics of the H-plane tee were studied Successfully, and the output power at the two ports was measured.
+<img width="1280" height="483" alt="WhatsApp Image 2026-12-19 at 9 49 47 AM (11)" src="https://github.com/user-attachments/assets/ce579442-df60-4260-bbaa-0ae100bd6520" />
+
